@@ -1,4 +1,3 @@
-# HoIn Lee
 
 Frontend engineer building web products with React, Next.js, and TypeScript. I care about useful features, reliable interfaces, and code that's easy to maintain.
 
